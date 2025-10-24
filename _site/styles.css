@@ -1,0 +1,62 @@
+/* css styles */
+project:
+  type: website
+
+website:
+  title: "Juan Felipe Escobar"
+  navbar:
+    right:
+      - text: Education
+        href: education.qmd
+      - text: Experience
+        href: experience.qmd
+      - text: References
+        href: references.qmd
+      - text: Skills
+        href: skills.qmd
+        text: Contact
+        href: contact.qmd
+.headshot {
+  width: 180px;           /* tamaño (ajústalo a 150–200px según prefieras) */
+  height: 180px;          /* asegúrate de mantenerlo igual que el ancho */
+  border-radius: 50%;     /* hace la foto circular */
+  object-fit: cover;      /* recorta bien la imagen dentro del círculo */
+  display: block;         /* permite centrarla con margin */
+  margin: 0 auto 1.2rem;  /* centrada horizontalmente + margen inferior */
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15); /* sombra suave opcional */
+}
+
+.pill {
+  display: inline-block;
+  margin: 0.3rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: 999px;
+  border: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none !important;
+  color: #000;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.08);
+}
+
+.pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+.pill-green  { background: #b8e986; }   
+.pill-blue   { background: #b8e3f4; }   
+.pill-yellow { background: #ffe680; }  
+.pill-gray   { background: #e0e0e0; }   
+.pill-purple { background: #d1c4e9; }   
+
+format:
+  html:
+    theme: cosmo
+    toc: false
+    smooth-scroll: true
+    anchor-sections: true
+    css: styles.css
+

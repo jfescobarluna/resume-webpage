@@ -1,0 +1,29 @@
+project:
+  type: website
+
+website:
+  title: "Juan Felipe Escobar"
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Experience
+        href: experience.qmd
+      - text: Education
+        href: education.qmd   
+      - text: References
+        href: references.qmd  
+      - text: Skills
+        href: skills.qmd     
+      - text: Contact
+        href: contact.qmd    
+
+format:
+  html:
+    theme: cosmo
+    toc: false
+    smooth-scroll: true
+    anchor-sections: true
+
+
+

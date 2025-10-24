@@ -1,0 +1,23 @@
+{
+  "index.qmd": {
+    "index.html": "5a76910a"
+  },
+  "about.qmd": {
+    "about.html": "5858d132"
+  },
+  "experience.qmd": {
+    "experience.html": "486ead65"
+  },
+  "contact.qmd": {
+    "contact.html": "e59dbf62"
+  },
+  "education.qmd": {
+    "education.html": "a61becbf"
+  },
+  "references.qmd": {
+    "references.html": "dc229c2f"
+  },
+  "skills.qmd": {
+    "skills.html": "e66fad4a"
+  }
+}
